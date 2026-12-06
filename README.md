@@ -7,7 +7,7 @@ This repository is the starting point for the build history, hardware reference,
 ## Start here
 
 - [PiRAMID on the bench](docs/build-log/piramid-on-the-bench.md) documents the early hardware setup before the enclosure.
-- [PiRAMID and MIRAGE parts list](hardware/parts/PiRAMID_MIRAGE_Parts_List%202.xlsx) is the project-level Excel workbook. The bench entry describes the hardware visible at that stage.
+- [PiRAMID and MIRAGE parts list](hardware/parts/PiRAMID_MIRAGE_Parts_List%203.xlsx) is the project-level Excel workbook. The bench entry describes the hardware visible at that stage.
 
 ## Component repositories
 

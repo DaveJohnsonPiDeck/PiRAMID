@@ -21,4 +21,4 @@ Before I laid out the case, PiRAMID was spread across the bench. These photos sh
 - Raspberry Pi Touch Display 2, 7-inch
 - Desktop monitor
 
-[Download the project-level parts workbook](../../hardware/parts/PiRAMID_MIRAGE_Parts_List%202.xlsx).
+[Download the project-level parts workbook](../../hardware/parts/PiRAMID_MIRAGE_Parts_List%203.xlsx).
